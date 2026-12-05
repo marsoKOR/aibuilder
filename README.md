@@ -5,7 +5,7 @@ Type what you want. An AI designs it, and a player-looking builder walks around 
 **Status:** this source has not yet been compiled against Minecraft or tested in game.
 
 ## 1. Build the jar
-- On your PC: install JDK 21, then run `gradlew.bat build` (Windows) or `./gradlew build` (Mac/Linux) in this folder.
+- On your PC: install JDK 25, then run `gradlew.bat build` (Windows) or `./gradlew build` (Mac/Linux) in this folder.
   The jar appears in `build/libs/`.
 - Or without installing anything: upload this folder (including `.github`) to a GitHub repository,
   open the Actions tab, and download the `aibuilder` artifact when the run finishes.
