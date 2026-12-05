@@ -34,7 +34,6 @@ public final class BuildJob {
     private static final Set<String> BANNED = Set.of("tnt", "lava", "water", "fire", "soul_fire",
         "command_block", "chain_command_block", "repeating_command_block", "structure_block",
         "jigsaw", "bedrock", "barrier", "end_portal", "nether_portal", "spawner", "trial_spawner");
-    private static final double REACH = 4.5;
     // Send to clients without neighbour shape updates, so half-built doors do not pop off.
     private static final int PLACE_FLAGS = Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE;
 
@@ -214,7 +213,7 @@ public final class BuildJob {
     private boolean canWorkFrom(Vec3 feet, BlockPos block, Vec3 target) {
         boolean insideBlock = Math.abs(feet.x - target.x) < 0.8 && Math.abs(feet.z - target.z) < 0.8
             && block.getY() > feet.y - 1 && block.getY() < feet.y + 1.8;
-        return !insideBlock && feet.add(0, 1.62, 0).distanceTo(target) <= REACH;
+        return !insideBlock && (config.reach <= 0 || feet.add(0, 1.62, 0).distanceTo(target) <= config.reach);
     }
 
     private boolean standable(PathFinder.Cell c) {

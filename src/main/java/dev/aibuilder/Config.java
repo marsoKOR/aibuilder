@@ -16,6 +16,8 @@ public class Config {
     public String builderName = "Alex";
     /** Player name whose skin the builder wears. Empty = default skin. */
     public String skin = "";
+    /** How far the builder can place blocks. 0 = unlimited. */
+    public double reach = 4.5;
     public int minTicksPerBlock = 4;
     public int maxTicksPerBlock = 9;
 
