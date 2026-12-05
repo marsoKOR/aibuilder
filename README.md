@@ -48,7 +48,7 @@ Then: `/aibuild make a cozy spruce cabin with a chimney`
 | `/aibuild undo` | Remove the last build (until the server restarts) |
 
 ## Looks
-`builderName`, `skin` (any Java player name), `reach` (blocks, default 4.5, `0` = unlimited), `minTicksPerBlock`, `maxTicksPerBlock` (20 ticks = 1 second).
+`builderName`, `skin` (any Java player name), `reach` (blocks, default `0` = unlimited), `minTicksPerBlock`, `maxTicksPerBlock` (20 ticks = 1 second).
 
 ## Limits
 - Builds are at most 32x32x32 and never replace solid blocks that are already there.

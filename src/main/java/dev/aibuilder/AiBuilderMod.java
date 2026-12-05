@@ -129,7 +129,8 @@ public class AiBuilderMod implements ModInitializer {
         job = next;
         last = next;
         owner = source;
-        say(source, config.builderName + " is building " + next.total + " blocks.");
+        say(source, "[v1.1.0] " + config.builderName + " is building " + next.total + " blocks. Reach: "
+            + (config.reach <= 0 ? "unlimited" : config.reach + " blocks"));
     }
 
     private int stop(CommandContext<CommandSourceStack> context) {
