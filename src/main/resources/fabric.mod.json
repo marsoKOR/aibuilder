@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "aibuilder",
+  "version": "${version}",
+  "name": "AI Builder",
+  "description": "A human-like builder that constructs what you describe.",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.aibuilder.AiBuilderMod"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
